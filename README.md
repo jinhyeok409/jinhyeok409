@@ -1,24 +1,39 @@
-![Jinhyeok Kim · Computer Vision & App Development](./profile.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
+  <img src="./banner-light.svg" alt="Jinhyeok Kim. Seeing, building, refining." width="100%">
+</picture>
 
-웹캠으로 자세를 분석하고, 카메라 영상에서 낙상 징후를 찾는 프로젝트를 만들었습니다.
+일하면서 발견한 불편을 직접 도구로 바꾸는 개발자 **김진혁**입니다.<br>
+지금은 KAIST 자연과학대학에서 행정 인턴으로 일하며 행정 업무를 개선하고 있습니다.
+
+**[포트폴리오](https://jinhyeok409.github.io)** · **[이력서](https://jinhyeok409.github.io/assets/files/resume.pdf)** · **[이메일](mailto:kjh122764@naver.com)**
 
 ### 대표 프로젝트
 
-| 프로젝트 | 주요 기능 | 기술 |
-| :--- | :--- | :--- |
-| **PoseCorrection** · [앱](https://github.com/Kimchi-Bokeumbab/PoseCorrection-front) / [서버](https://github.com/Kimchi-Bokeumbab/PoseCorrection-back) | 웹캠으로 자세를 분석해 교정 방법을 안내하고 변화 기록을 보여주는 데스크톱 앱 | React · Electron · Python |
-| **[Fall Detection](https://github.com/jinhyeok409/embed)** | 실내 영상에서 어깨 높이의 변화를 추적해 낙상 징후를 감지하는 시스템 | OpenCV · MediaPipe |
+**[Booking Ledger](https://jinhyeok409.github.io/project.html?id=classroom-booking)** · KAIST 행정 AI 공모전 우수상<br>
+20~30칸씩 옮겨 적던 강의실 반복 예약을 기간·요일 입력 한 번으로 등록하는 관리대장<br>
+`Excel` `ChatGPT`
 
-### 이전 프로젝트
+**[PoseCorrection](https://jinhyeok409.github.io/project.html?id=posecorrection)** · [앱 코드](https://github.com/Kimchi-Bokeumbab/PoseCorrection-front) · [서버 코드](https://github.com/Kimchi-Bokeumbab/PoseCorrection-back)<br>
+웹캠으로 자세를 판별하고 맞춤 교정과 스트레칭을 안내하는 데스크톱 앱<br>
+`React` `Electron` `Python` `MediaPipe` `PyTorch`
 
-- **[Tripset](https://github.com/jinhyeok409/CBNU_tripset)** · 여행 일정을 관리하고 여행 이야기를 나누는 앱의 프런트엔드 `Flutter`
-- **[Futsal Mate](https://github.com/jinhyeok409/CBNU_futsalmate)** · 풋살 경기 일정을 정하고 참가 여부를 투표하는 웹 서비스 `Java`
+**[Fall Detection](https://jinhyeok409.github.io/project.html?id=fall-detection)** · [코드](https://github.com/jinhyeok409/embed)<br>
+자세 추정으로 낙상 징후를 감지하고 손동작으로 조명을 제어하는 임베디드 시스템<br>
+`Python` `OpenCV` `Raspberry Pi` `Flask`
+
+### 지금 만드는 것
+
+- **[Gongspec](https://jinhyeok409.github.io/project.html?id=gongspec)** · 자격증·어학 점수로 기관별 공기업 서류전형 점수를 계산하는 웹 서비스 `Next.js` `TypeScript`
+- **[Gongcheck](https://jinhyeok409.github.io/project.html?id=gongcheck)** · 공기업 준비생을 위한 채용 공고·지원 전형·공부 기록 관리 플랫폼 `Next.js` `Supabase`
+- **[Taskflow](https://jinhyeok409.github.io/project.html?id=taskflow)** · 칸반 기반 할 일 관리 웹앱 `Next.js` `Prisma`
 
 <details>
-<summary>충북대학교 수업과 과제 보기</summary>
+<summary><b>이전 프로젝트와 수업 과제</b></summary>
 
-- [컴퓨터 비전 실습](https://github.com/jinhyeok409/CBNU_computer_vision)
-- [영상 처리 과제 · 감마 보정, 명암 변환, 필터링](https://github.com/jinhyeok409/computer_vision_HW-2)
-- [Java 기초 문제 풀이](https://github.com/jinhyeok409/CBNU_java100)
+- [Torrent Clone](https://github.com/Jeong-Je/torrent-clone) · 파일을 조각으로 나눠 여러 피어에게서 동시에 받는 토렌트 시스템 `C`
+- [Tripset](https://github.com/jinhyeok409/CBNU_tripset) · 여행 일정과 이야기를 나누는 앱 `Flutter`
+- [Futsal Mate](https://github.com/jinhyeok409/CBNU_futsalmate) · 풋살 경기 일정을 정하고 참가 여부를 투표하는 웹 서비스 `Java`
+- [컴퓨터 비전 실습](https://github.com/jinhyeok409/CBNU_computer_vision) · [영상 처리 과제](https://github.com/jinhyeok409/computer_vision_HW-2) · [Java 기초 문제 풀이](https://github.com/jinhyeok409/CBNU_java100)
 
 </details>

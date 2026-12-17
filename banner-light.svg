@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="t">
+<title id="t">Jinhyeok Kim. Seeing, building, refining.</title>
+<style>
+text{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.c{fill:#1f4e9e;fill-opacity:0;stroke:#c9cdd4;stroke-width:1.5;animation:fill 2.9s linear backwards}
+.b{fill:#1f4e9e;transform-origin:779px 0;animation:draw .9s cubic-bezier(.22,1,.36,1) 3.4s backwards}
+@keyframes fill{0%{fill-opacity:0}6%,82%{fill-opacity:.32}100%{fill-opacity:0}}
+@keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.c,.b{animation:none}}
+</style>
+<text x="0" y="126" font-size="92" font-weight="700" letter-spacing="-4" fill="#0d0d0d">Jinhyeok Kim</text>
+<text x="3" y="180" font-size="34" letter-spacing="-.6" fill="#6b6b66">Seeing, building, refining.</text>
+<rect class="c" x="779" y="26" width="30" height="30" style="animation-delay:0.30s"/>
+<rect class="c" x="817" y="26" width="30" height="30" style="animation-delay:0.37s"/>
+<rect class="c" x="855" y="26" width="30" height="30" style="animation-delay:0.44s"/>
+<rect class="c" x="893" y="26" width="30" height="30" style="animation-delay:0.51s"/>
+<rect class="c" x="931" y="26" width="30" height="30" style="animation-delay:0.58s"/>
+<rect class="c" x="969" y="26" width="30" height="30" style="animation-delay:0.65s"/>
+<rect class="c" x="779" y="64" width="30" height="30" style="animation-delay:0.72s"/>
+<rect class="c" x="817" y="64" width="30" height="30" style="animation-delay:0.79s"/>
+<rect class="c" x="855" y="64" width="30" height="30" style="animation-delay:0.86s"/>
+<rect class="c" x="893" y="64" width="30" height="30" style="animation-delay:0.93s"/>
+<rect class="c" x="931" y="64" width="30" height="30" style="animation-delay:1.00s"/>
+<rect class="c" x="969" y="64" width="30" height="30" style="animation-delay:1.07s"/>
+<rect class="c" x="779" y="102" width="30" height="30" style="animation-delay:1.14s"/>
+<rect class="c" x="817" y="102" width="30" height="30" style="animation-delay:1.21s"/>
+<rect class="c" x="855" y="102" width="30" height="30" style="animation-delay:1.28s"/>
+<rect class="c" x="893" y="102" width="30" height="30" style="animation-delay:1.35s"/>
+<rect class="c" x="931" y="102" width="30" height="30" style="animation-delay:1.42s"/>
+<rect class="c" x="969" y="102" width="30" height="30" style="animation-delay:1.49s"/>
+<rect class="c" x="779" y="140" width="30" height="30" style="animation-delay:1.56s"/>
+<rect class="c" x="817" y="140" width="30" height="30" style="animation-delay:1.63s"/>
+<rect class="c" x="855" y="140" width="30" height="30" style="animation-delay:1.70s"/>
+<rect class="c" x="893" y="140" width="30" height="30" style="animation-delay:1.77s"/>
+<rect class="c" x="931" y="140" width="30" height="30" style="animation-delay:1.84s"/>
+<rect class="c" x="969" y="140" width="30" height="30" style="animation-delay:1.91s"/>
+<rect class="c" x="779" y="178" width="30" height="30" style="animation-delay:1.98s"/>
+<rect class="c" x="817" y="178" width="30" height="30" style="animation-delay:2.05s"/>
+<rect class="c" x="855" y="178" width="30" height="30" style="animation-delay:2.12s"/>
+<rect class="c" x="893" y="178" width="30" height="30" style="animation-delay:2.19s"/>
+<rect class="c" x="931" y="178" width="30" height="30" style="animation-delay:2.26s"/>
+<rect class="c" x="969" y="178" width="30" height="30" style="animation-delay:2.33s"/>
+<rect class="b" x="779" y="102" width="220" height="30"/>
+<rect x="0" y="250" width="1000" height="2" fill="#0d0d0d"/>
+</svg>
